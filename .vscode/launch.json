@@ -1,0 +1,10 @@
+{
+    "configurations": [
+        {
+            "name": "Panda",
+            "request": "launch",
+            "type": "dart",
+            "noDebug": true
+        },
+    ]
+}
