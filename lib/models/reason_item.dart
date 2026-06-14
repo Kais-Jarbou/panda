@@ -1,11 +1,11 @@
 class ReasonItem {
   final String title;
   final String description;
-  final String imageUrl;
+  final String image;
 
   ReasonItem({
     required this.title,
     required this.description,
-    required this.imageUrl,
+    required this.image,
   });
 }
