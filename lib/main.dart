@@ -28,7 +28,6 @@ class _MainAppState extends State<MainApp> {
   Widget build(BuildContext context) {
     return MaterialApp(
       theme: ThemeData(
-        scaffoldBackgroundColor: Colors.white,
         elevatedButtonTheme: ElevatedButtonThemeData(
           style: ElevatedButton.styleFrom(
             backgroundColor: Colors.white,
@@ -55,7 +54,7 @@ class _MainAppState extends State<MainApp> {
                     children: [
                       WelcomeScreen(controller: controller),
                       TogetherScreen(controller: controller),
-                      ReasonsScreen(),
+                      ReasonsScreen(controller: controller),
                     ],
                   ),
                 ),
@@ -67,7 +66,11 @@ class _MainAppState extends State<MainApp> {
                       controller: controller,
                       count: 3,
                       effect: const ScrollingDotsEffect(
-                        activeDotColor: Colors.teal,
+                        dotWidth: 10,
+                        dotHeight: 10,
+                        spacing: 16,
+                        dotColor: Color.fromARGB(255, 227, 228, 229),
+                        activeDotColor: Color.fromARGB(255, 1, 170, 153),
                       ),
                       onDotClicked: (index) {
                         controller.animateToPage(

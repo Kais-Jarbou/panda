@@ -34,7 +34,7 @@ class WelcomeScreen extends StatelessWidget {
                   padding: const EdgeInsets.all(8.0),
                   child: Text(
                     'Next',
-                    style: GoogleFonts.openSans(
+                    style: GoogleFonts.fredoka(
                       fontSize: 18,
                       color: Colors.black,
                     ),
