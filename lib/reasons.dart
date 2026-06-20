@@ -34,13 +34,40 @@ class ReasonsScreen extends StatelessWidget {
                   height: 1.45,
                 ),
               ),
+              const SizedBox(height: 8),
             ],
           ),
           Expanded(
             child: ListView.builder(
               padding: const EdgeInsets.symmetric(vertical: 16),
-              itemCount: reasons.length,
+              itemCount: reasons.length + 1,
               itemBuilder: (context, index) {
+                if (index == reasons.length) {
+                  return ElevatedButton(
+                    onPressed: () {
+                      controller.nextPage(
+                        duration: const Duration(milliseconds: 500),
+                        curve: Curves.easeInOut,
+                      );
+                    },
+                    child: SizedBox(
+                      width: double.infinity,
+                      child: Center(
+                        child: Padding(
+                          padding: const EdgeInsets.all(8.0),
+                          child: Text(
+                            'Next',
+                            style: GoogleFonts.fredoka(
+                              fontSize: 18,
+                              color: Colors.black,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  );
+                }
+
                 final reason = reasons[index];
 
                 return ReasonWidget(reason: reason);

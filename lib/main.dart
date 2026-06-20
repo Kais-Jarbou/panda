@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:panda_app/birthday.dart';
 import 'package:panda_app/core/assets.dart';
 import 'package:panda_app/reasons.dart';
 import 'package:panda_app/together.dart';
@@ -55,6 +56,7 @@ class _MainAppState extends State<MainApp> {
                       WelcomeScreen(controller: controller),
                       TogetherScreen(controller: controller),
                       ReasonsScreen(controller: controller),
+                      BirthdayScreen(),
                     ],
                   ),
                 ),
@@ -64,7 +66,7 @@ class _MainAppState extends State<MainApp> {
                     alignment: Alignment.bottomCenter,
                     child: SmoothPageIndicator(
                       controller: controller,
-                      count: 3,
+                      count: 4,
                       effect: const ScrollingDotsEffect(
                         dotWidth: 10,
                         dotHeight: 10,
