@@ -35,7 +35,7 @@ class ReasonWidget extends StatelessWidget {
                       Container(
                         decoration: BoxDecoration(color: Colors.blueGrey),
                       ),
-                      Image.asset(reason.image, fit: BoxFit.fitWidth),
+                      Image.asset(reason.image, fit: BoxFit.contain),
                       Positioned(
                         left: 16,
                         top: 16,
