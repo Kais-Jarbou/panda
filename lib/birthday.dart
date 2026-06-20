@@ -10,8 +10,11 @@ class BirthdayScreen extends StatefulWidget {
 }
 
 class _BirthdayScreenState extends State<BirthdayScreen> {
-  TextStyle style() =>
-      TextStyle(fontSize: 24, fontWeight: FontWeight.bold, color: Colors.white);
+  TextStyle style() => GoogleFonts.fredoka(
+    fontSize: 24,
+    fontWeight: FontWeight.bold,
+    color: Colors.white,
+  );
 
   late final widgets = [
     Text(

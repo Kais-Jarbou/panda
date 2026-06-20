@@ -20,9 +20,11 @@ class TogetherScreen extends StatelessWidget {
               spacing: 24,
               children: [
                 TimeSinceCounter(startDate: DateTime(2024, 11, 5, 22, 0, 0)),
-                ClipRRect(
-                  borderRadius: BorderRadius.circular(16),
-                  child: Image.asset(AppAssets.together, fit: BoxFit.fill),
+                Expanded(
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(16),
+                    child: Image.asset(AppAssets.together, fit: BoxFit.fill),
+                  ),
                 ),
               ],
             ),
