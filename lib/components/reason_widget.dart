@@ -28,23 +28,14 @@ class ReasonWidget extends StatelessWidget {
                   top: Radius.circular(24),
                 ),
                 child: SizedBox(
-                  height: 180,
+                  height: 500,
                   child: Stack(
                     fit: StackFit.expand,
                     children: [
-                      Image.asset(reason.image, fit: BoxFit.cover),
                       Container(
-                        decoration: BoxDecoration(
-                          gradient: LinearGradient(
-                            colors: [
-                              Colors.black.withAlpha(13),
-                              Colors.black.withAlpha(90),
-                            ],
-                            begin: Alignment.topCenter,
-                            end: Alignment.bottomCenter,
-                          ),
-                        ),
+                        decoration: BoxDecoration(color: Colors.blueGrey),
                       ),
+                      Image.asset(reason.image, fit: BoxFit.fitWidth),
                       Positioned(
                         left: 16,
                         top: 16,
@@ -78,6 +69,7 @@ class ReasonWidget extends StatelessWidget {
                 ),
                 child: Text(
                   reason.description,
+                  textDirection: TextDirection.rtl,
                   style: GoogleFonts.fredoka(
                     fontSize: 16,
                     color: const Color(0xFF2F3542),
